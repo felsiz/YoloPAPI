@@ -1,0 +1,8 @@
+file,pattern,white_lights,state,x1,y1,x2,y2,cx1,cx2,cx3,cx4,cy,radius
+dark_01_too_high_WWWW.png,WWWW,4,too_high,548,416,1876,645,671.9,1031.9,1391.9,1751.9,530.5,62
+dark_02_slightly_high_WWWR.png,WWWR,3,slightly_high,532,424,1860,653,656.1,1016.1,1376.1,1736.1,538.7,62
+dark_03_on_slope_WWRR.png,WWRR,2,on_slope,545,429,1873,658,669.5,1029.5,1389.5,1749.5,543.2,62
+dark_04_slightly_low_WRRR.png,WRRR,1,slightly_low,537,419,1865,649,660.6,1020.6,1380.6,1740.6,534.0,62
+dark_05_too_low_RRRR.png,RRRR,0,too_low,535,430,1863,660,659.2,1019.2,1379.2,1739.2,545.1,62
+dark_06_on_slope_reversed_RRWW.png,RRWW,2,on_slope_reversed,543,424,1871,654,667.3,1027.3,1387.3,1747.3,539.1,62
+dark_07_slightly_high_reversed_RWWW.png,RWWW,3,slightly_high_reversed,534,420,1862,649,658.3,1018.3,1378.3,1738.3,534.7,62

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Program output
+snapshots/
+runs/
+out/
+*.mp4
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training and test pictures: not published
+/dataset/RealPAPI2/
+/dataset/SynthPAPI3/
+/dataset/test_pictures/
+/dataset/**/*.jpg
+/dataset/**/*.png

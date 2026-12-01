@@ -1,0 +1,8 @@
+
+train:
+  - RealPAPI2/images/train      # 160 real photos + simulator screenshots (15 without a PAPI)
+  - SynthPAPI3/images/train     # 540 synthetic images (synth/generate_papi.py v3)
+val:
+  - RealPAPI2/images/val        # 40 real images, never trained on
+names:
+  0: PAPI

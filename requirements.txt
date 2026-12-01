@@ -1,0 +1,3 @@
+# Versions used for the final model (course Docker container, Python 3.12)
+ultralytics==8.4.164      # YOLO26n; also installs opencv-python, numpy, torch, matplotlib
+

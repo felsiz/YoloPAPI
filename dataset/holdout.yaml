@@ -1,0 +1,6 @@
+# Held-out synthetic test set: 60 generated images NOT used in training (PAPIs + decoy rows,
+# 8 images without any PAPI). Used by tools/compare_models.py. Pass with an absolute path.
+train: SynthPAPI3/images/val
+val: SynthPAPI3/images/val
+names:
+  0: PAPI
